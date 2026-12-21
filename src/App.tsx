@@ -18,8 +18,8 @@ const user:UserProfileProps = {
 export default function App() {
   return (
     <>
-    <Header></Header>
-    <UserProfile {...user}/>
+    <Header>Header</Header>
+    <UserProfile {...user}></UserProfile>
 <Button>Click me</Button>
     </>
   )
