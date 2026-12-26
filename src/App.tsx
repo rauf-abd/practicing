@@ -1,26 +1,16 @@
-import Button from "./components/Button";
+import Counter from "./components/Counter";
 import Header from "./components/Header";
-import type { UserProfileProps } from "./components/UserProfile";
-import UserProfile from "./components/UserProfile";
-
-const user:UserProfileProps = {
-  info:{
-    userName: 'Kele deli',
-    role:'Developer',
-    description: 'Front end developer with quite good skills'
-  },
-  stats:{
-    projectCount:10,
-    experience:'8 years'
-  }
-}
+import Like from "./components/Like";
+import Users from "./components/Users";
 
 export default function App() {
   return (
     <>
-    <Header>Header</Header>
-    <UserProfile {...user}></UserProfile>
-<Button>Click me</Button>
+      <Header>Header</Header>
+      <Counter></Counter>
+      <Like liked={false} likeCount={0} onClick={() => {}}></Like>
+
+      <Users></Users>
     </>
-  )
+  );
 }

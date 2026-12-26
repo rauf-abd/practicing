@@ -1,5 +1,11 @@
-export default function Button({children}:{children:React.ReactNode}) {
-  return (
-   <button>{children}</button>
-  )
+import type { MouseEventHandler } from "react";
+
+export default function Button({
+  children,
+  onClick,
+}: {
+  children: React.ReactNode;
+  onClick: MouseEventHandler<HTMLButtonElement>;
+}) {
+  return <button onClick={onClick}>{children}</button>;
 }
