@@ -22,6 +22,7 @@ export default function User({
     >
       <UserProfile {...user}></UserProfile>
       <UserStatus
+        userId={user.id}
         isOnline={user.active}
         onChange={() => onUserStatusChange(user.id)}
       ></UserStatus>

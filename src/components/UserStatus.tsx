@@ -1,9 +1,11 @@
 import { type ChangeEventHandler } from "react";
 
 export default function UserStatus({
+  userId,
   isOnline,
   onChange,
 }: {
+  userId: number;
   isOnline: boolean;
   onChange: ChangeEventHandler;
 }) {
@@ -12,11 +14,13 @@ export default function UserStatus({
       <input
         type="checkbox"
         name="userStatus"
-        id="userStatus"
+        id={"userStatus" + userId}
         checked={isOnline}
         onChange={onChange}
       />
-      <label>User is {isOnline ? "online" : "offline"} now.</label>
+      <label htmlFor={"userStatus" + userId}>
+        User is {isOnline ? "online" : "offline"} now.
+      </label>
     </div>
   );
 }
