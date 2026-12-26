@@ -1,4 +1,4 @@
-import React, { type MouseEventHandler } from "react";
+import { type MouseEventHandler } from "react";
 import Button from "./Button";
 
 export default function Like({

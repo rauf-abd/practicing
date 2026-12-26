@@ -1,4 +1,4 @@
-import React, { type ChangeEventHandler } from "react";
+import { type ChangeEventHandler } from "react";
 
 export default function UserStatus({
   isOnline,
@@ -16,9 +16,7 @@ export default function UserStatus({
         checked={isOnline}
         onChange={onChange}
       />
-      <label htmlFor="userStatus">
-        User is {isOnline ? "online" : "offline"}.
-      </label>
+      <label>User is {isOnline ? "online" : "offline"} now.</label>
     </div>
   );
 }
